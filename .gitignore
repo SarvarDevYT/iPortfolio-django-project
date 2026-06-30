@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+*.sqlite3
+media/
+
+# Python
+*.pyo
+*.pyd
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Static collected files
+staticfiles/
